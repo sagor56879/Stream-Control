@@ -1,5 +1,6 @@
 {
   "whitelist": [
-    "0CC6E6761F2A23BD"
+    { "hwid": "a25194709fa96b8bcfe35c3db3e2878a1a464a387e8efbe6598a94cabba2b2e5", "active": true },
+  
   ]
 }
